@@ -587,249 +587,55 @@
       <div class="best-card">
         <div class="best-head">
           <h3>برترین های ماه ایران</h3>
-          <div class="best-select-wrapper">
-            <select class="best-select" id="month-select">
-              <option value="shahrivar">بهترین‌های ماه شهریور</option>
-              <option value="mehr">بهترین‌های ماه مهر</option>
-              <option value="aban" selected>بهترین‌های ماه آبان</option>
-              <option value="azar">بهترین‌های ماه آذر</option>
-            </select>
+          <button class="best-select" type="button">
+            بهترین بازیکن ماه آبان
+            <span aria-hidden="true">▾</span>
+          </button>
+        </div>
+
+        <div class="best-tabs">
+          <button class="tab active">بازیکن</button>
+          <button class="tab">مربی</button>
+          <button class="tab">جوان</button>
+          <button class="tab">مهار</button>
+          <button class="tab">گل</button>
+        </div>
+
+        <div class="best-hero">
+          <div class="best-hero__info">
+            <p class="eyebrow light">بازیکن برتر</p>
+            <h3>یاسر آسانی</h3>
+            <p class="muted light">استقلال</p>
           </div>
+          <div class="best-hero__score">۸.۴</div>
+          <img style="margin-right: 360px;" src="jasir_asani_image_thebest.jpg" alt="یاسر آسایی" class="best-hero__img">
         </div>
 
-        <div class="best-tabs" id="best-tabs">
-          <button class="tab active" data-target="player">بازیکن</button>
-          <button class="tab" data-target="coach">مربی</button>
-          <button class="tab" data-target="youth">جوان</button>
-          <button class="tab" data-target="save">مهار</button>
-          <button class="tab" data-target="goal">گل</button>
-        </div>
-
-        <!-- Player Tab Content -->
-        <div class="best-tab-content active" id="tab-player">
-          <div class="best-hero">
-            <div class="best-hero__top">
-              <div class="best-hero__info">
-                <p class="eyebrow">بازیکن برتر</p>
-                <h3>یاسر آسانی</h3>
-                <p class="muted">
-                  استقلال
-                  <span class="team-logo"></span>
-                </p>
-              </div>
+        <ul class="best-list compact">
+          <li class="best-item">
+            <div class="best-rank">۲</div>
+            <div class="best-info">
+              <div class="best-name">امیرحسین حسین‌زاده</div>
+              <div class="best-team muted">تراکتور</div>
             </div>
-            <div class="best-hero__score">۸.۴</div>
-            <img src="" alt="بازیکن برتر" class="best-hero__img">
-          </div>
-
-          <ul class="best-list compact">
-            <li class="best-item">
-              <div class="best-rank">۲</div>
-              <div class="best-info">
-                <div class="best-name">امیرحسین حسین‌زاده</div>
-                <div class="best-team">تراکتور</div>
-              </div>
-              <div class="best-score">۷.۹</div>
-              <img src="" alt="نفر دوم">
-            </li>
-            <li class="best-item">
-              <div class="best-rank">۳</div>
-              <div class="best-info">
-                <div class="best-name">رنی بوبوی</div>
-                <div class="best-team">چادرملو اردکان</div>
-              </div>
-              <div class="best-score">۷.۸</div>
-              <img src="" alt="نفر سوم">
-            </li>
-          </ul>
-        </div>
-
-        <!-- Coach Tab Content -->
-        <div class="best-tab-content" id="tab-coach">
-          <div class="best-hero">
-            <div class="best-hero__top">
-              <div class="best-hero__info">
-                <p class="eyebrow">مربی برتر</p>
-                <h3>سعید اخباری</h3>
-                <p class="muted">
-                  چادرملو اردکان
-                  <span class="team-logo"></span>
-                </p>
-              </div>
+            <div class="best-score">۷.۹</div>
+            <img src="amirhossien_image_thebest.jpg" alt="امیرحسین حسین‌زاده">
+            <button type="button" class="info-btn small" aria-label="مشاهده جزئیات"></button>
+          </li>
+          <li class="best-item">
+            <div class="best-rank">۳</div>
+            <div class="best-info">
+              <div class="best-name">رنی بوبوی</div>
+              <div class="best-team muted">چادرملو اردکان</div>
             </div>
-            <div class="best-hero__score">۹.۲</div>
-            <img src="" alt="مربی برتر" class="best-hero__img">
-          </div>
+            <div class="best-score">۷.۸</div>
+            <img src="reni_image_thebest.jpg" alt="رنی بویوی">
+            <button type="button" class="info-btn small" aria-label="مشاهده جزئیات"></button>
+          </li>
+        </ul>
 
-          <ul class="best-list compact">
-            <li class="best-item">
-              <div class="best-rank">۲</div>
-              <div class="best-info">
-                <div class="best-name">ریکاردو ساپینتو</div>
-                <div class="best-team">استقلال</div>
-              </div>
-              <div class="best-score">۸.۹</div>
-              <img src="" alt="نفر دوم">
-            </li>
-            <li class="best-item">
-              <div class="best-rank">۳</div>
-              <div class="best-info">
-                <div class="best-name">محرم نویدکیا</div>
-                <div class="best-team">سپاهان</div>
-              </div>
-              <div class="best-score">۸.۰</div>
-              <img src="" alt="نفر سوم">
-            </li>
-          </ul>
-        </div>
-
-        <!-- Youth Tab Content -->
-        <div class="best-tab-content" id="tab-youth">
-          <div class="best-hero">
-            <div class="best-hero__top">
-              <div class="best-hero__info">
-                <p class="eyebrow">بازیکن جوان برتر</p>
-                <h3>آریا شفیع‌دوست</h3>
-                <p class="muted">
-                  سپاهان
-                  <span class="team-logo"></span>
-                </p>
-              </div>
-            </div>
-            <div class="best-hero__score">۸.۳</div>
-            <img src="" alt="جوان برتر" class="best-hero__img">
-          </div>
-
-          <ul class="best-list compact">
-            <li class="best-item">
-              <div class="best-rank">۲</div>
-              <div class="best-info">
-                <div class="best-name">مسعود محبی</div>
-                <div class="best-team">خیبر خرم‌آباد</div>
-              </div>
-              <div class="best-score">۸.۰</div>
-              <img src="" alt="نفر دوم">
-            </li>
-            <li class="best-item">
-              <div class="best-rank">۳</div>
-              <div class="best-info">
-                <div class="best-name">فرهان جعفری</div>
-                <div class="best-team">ملوان</div>
-              </div>
-              <div class="best-score">۷.۳</div>
-              <img src="" alt="نفر سوم">
-            </li>
-          </ul>
-        </div>
-
-        <!-- Save Tab Content -->
-        <div class="best-tab-content" id="tab-save">
-          <div class="best-hero">
-            <div class="best-hero__top">
-              <div class="best-hero__info">
-                <p class="eyebrow">مهار توپ برتر</p>
-                <h3>علیرضا بیرانوند</h3>
-                <p class="muted">
-                  تراکتور
-                  <span class="team-logo"></span>
-                </p>
-              </div>
-              <div class="play-video"></div>
-            </div>
-            <div class="best-hero__score">۹.۳</div>
-            <img src="" alt="مهار برتر" class="best-hero__img">
-          </div>
-
-          <ul class="best-list compact">
-            <li class="best-item">
-              <div class="best-rank">۲</div>
-              <div class="best-info">
-                <div class="best-name">حامد لک</div>
-                <div class="best-team">فولاد</div>
-              </div>
-              <div class="best-score">۹.۱</div>
-              <img src="" alt="نفر دوم">
-              <div class="play-sm">▶</div>
-            </li>
-            <li class="best-item">
-              <div class="best-rank">۳</div>
-              <div class="best-info">
-                <div class="best-name">پیام نیازمند</div>
-                <div class="best-team">سپاهان</div>
-              </div>
-              <div class="best-score">۸.۸</div>
-              <img src="" alt="نفر سوم">
-              <div class="play-sm">▶</div>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Goal Tab Content -->
-        <div class="best-tab-content" id="tab-goal">
-          <div class="best-hero">
-            <div class="best-hero__top">
-              <div class="best-hero__info">
-                <p class="eyebrow">گل برتر</p>
-                <h3>مارکو باکیچ</h3>
-                <p class="muted">
-                  نساجی
-                  <span class="team-logo"></span>
-                </p>
-              </div>
-              <div class="play-video"></div>
-            </div>
-            <div class="best-hero__score">۹.۵</div>
-            <img src="" alt="گل برتر" class="best-hero__img">
-          </div>
-
-          <ul class="best-list compact">
-            <li class="best-item">
-              <div class="best-rank">۲</div>
-              <div class="best-info">
-                <div class="best-name">مهدی نجفی</div>
-                <div class="best-team">پیکان</div>
-              </div>
-              <div class="best-score">۸.۷</div>
-              <img src="" alt="نفر دوم">
-              <div class="play-sm">▶</div>
-            </li>
-            <li class="best-item">
-              <div class="best-rank">۳</div>
-              <div class="best-info">
-                <div class="best-name">امیرحسین حسین‌زاده</div>
-                <div class="best-team">تراکتور</div>
-              </div>
-              <div class="best-score">۸.۲</div>
-              <img src="" alt="نفر سوم">
-              <div class="play-sm">▶</div>
-            </li>
-          </ul>
-        </div>
-
-        <a class="best-footer" href="#">مشاهده برترین‌ها</a>
+        <a class="best-footer" href="#">مشاهده برترین ها</a>
       </div>
-
-      <script>
-        // Tab switching logic
-        (function() {
-          const tabs = document.querySelectorAll('#best-tabs .tab');
-          const contents = document.querySelectorAll('.best-tab-content');
-
-          tabs.forEach(tab => {
-            tab.addEventListener('click', () => {
-              const target = tab.getAttribute('data-target');
-
-              // Update tabs
-              tabs.forEach(t => t.classList.remove('active'));
-              tab.classList.add('active');
-
-              // Update content
-              contents.forEach(c => c.classList.remove('active'));
-              document.getElementById(`tab-${target}`).classList.add('active');
-            });
-          });
-        })();
-      </script>
 
 
     <script>
