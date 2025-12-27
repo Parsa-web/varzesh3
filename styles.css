@@ -673,6 +673,9 @@ body {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 18px;
+  position: relative;
+  z-index: 1; /* Ensure proper stacking context */
+  overflow: visible; /* Allow dropdowns to extend beyond container */
 }
 
 .poll-card,
@@ -809,6 +812,7 @@ body {
   align-self: start;
   position: relative;
   z-index: 100000 !important; /* Extremely high z-index to stay on top */
+  overflow: visible; /* Allow dropdown to extend beyond card bounds */
 }
 
 .best-select {
@@ -834,11 +838,17 @@ body {
   box-shadow: 0 8px 20px rgba(32, 99, 180, 0.2);
 }
 
+.best-card .dropdown {
+  position: relative;
+  z-index: 100002 !important; /* Ensure dropdown container is on top */
+}
+
 .best-card .menu {
   min-width: 280px; /* Wider menu */
-  z-index: 100001 !important; /* Above the card */
+  z-index: 100003 !important; /* Highest z-index to be on top of everything */
   font-size: 18px;
   border: 2px solid rgba(32, 99, 180, 0.2);
+  position: absolute !important; /* Ensure absolute positioning */
 }
 
 .best-head {
@@ -848,7 +858,8 @@ body {
   gap: 10px;
   margin-bottom: 15px; /* More space */
   position: relative;
-  z-index: 10;
+  z-index: 100001; /* Higher z-index to ensure dropdown area is accessible */
+  overflow: visible; /* Prevent clipping of dropdown */
 }
 
 .best-tabs {
