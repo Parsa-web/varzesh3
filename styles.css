@@ -807,6 +807,28 @@ body {
 .best-card {
   background: linear-gradient(180deg, #ffffff 0%, #f5f7fb 100%);
   align-self: start;
+  position: relative;
+  z-index: 50;
+}
+
+.best-select {
+  border: 1px solid rgba(32, 99, 180, 0.2);
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px 16px;
+  font-weight: 700;
+  font-size: 16px;
+  color: #1f4e9f;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.best-card .menu {
+  min-width: 220px;
+  z-index: 100;
 }
 
 .best-head {
