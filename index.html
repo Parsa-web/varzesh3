@@ -584,58 +584,68 @@
         </form>
       </div>
 
-      <div class="best-card">
-        <div class="best-head">
-          <h3>برترین های ماه ایران</h3>
-          <button class="best-select" type="button">
-            بهترین بازیکن ماه آبان
-            <span aria-hidden="true">▾</span>
-          </button>
-        </div>
-
-        <div class="best-tabs">
-          <button class="tab active">بازیکن</button>
-          <button class="tab">مربی</button>
-          <button class="tab">جوان</button>
-          <button class="tab">مهار</button>
-          <button class="tab">گل</button>
-        </div>
-
-        <div class="best-hero">
-          <div class="best-hero__info">
-            <p class="eyebrow light">بازیکن برتر</p>
-            <h3>یاسر آسانی</h3>
-            <p class="muted light">استقلال</p>
+        <div class="best-card">
+          <div class="best-head">
+            <h3>برترین های ماه ایران</h3>
+            <div class="dropdown">
+              <button class="best-select trigger" type="button" aria-haspopup="true" aria-expanded="false">
+                <span id="best-month-label">بهترین بازیکن ماه آبان</span>
+                <span aria-hidden="true">▾</span>
+              </button>
+              <div class="menu" role="menu">
+                <a role="menuitem" href="#" class="month-option" data-month="آذر">آذر</a>
+                <a role="menuitem" href="#" class="month-option active-link" data-month="آبان">آبان</a>
+                <a role="menuitem" href="#" class="month-option" data-month="مهر">مهر</a>
+                <a role="menuitem" href="#" class="month-option" data-month="شهریور">شهریور</a>
+              </div>
+            </div>
           </div>
-          <div class="best-hero__score">۸.۴</div>
-          <img style="margin-right: 360px;" src="jasir_asani_image_thebest.jpg" alt="یاسر آسایی" class="best-hero__img">
+
+          <div class="best-tabs">
+            <button class="tab active" data-type="بازیکن">بازیکن</button>
+            <button class="tab" data-type="مربی">مربی</button>
+            <button class="tab" data-type="جوان">جوان</button>
+            <button class="tab" data-type="مهار">مهار</button>
+            <button class="tab" data-type="گل">گل</button>
+          </div>
+
+          <div id="best-content-area">
+            <div class="best-hero">
+              <div class="best-hero__info">
+                <p class="eyebrow light" id="best-hero-type">بازیکن برتر</p>
+                <h3 id="best-hero-name">یاسر آسانی</h3>
+                <p class="muted light" id="best-hero-team">استقلال</p>
+              </div>
+              <div class="best-hero__score" id="best-hero-score">۸.۴</div>
+              <img style="margin-right: 360px;" src="jasir_asani_image_thebest.jpg" alt="یاسر آسایی" class="best-hero__img" id="best-hero-img">
+            </div>
+
+            <ul class="best-list compact" id="best-list-items">
+              <li class="best-item">
+                <div class="best-rank">۲</div>
+                <div class="best-info">
+                  <div class="best-name">امیرحسین حسین‌زاده</div>
+                  <div class="best-team muted">تراکتور</div>
+                </div>
+                <div class="best-score">۷.۹</div>
+                <img src="amirhossien_image_thebest.jpg" alt="امیرحسین حسین‌زاده">
+                <button type="button" class="info-btn small" aria-label="مشاهده جزئیات"></button>
+              </li>
+              <li class="best-item">
+                <div class="best-rank">۳</div>
+                <div class="best-info">
+                  <div class="best-name">رنی بوبوی</div>
+                  <div class="best-team muted">چادرملو اردکان</div>
+                </div>
+                <div class="best-score">۷.۸</div>
+                <img src="reni_image_thebest.jpg" alt="رنی بویوی">
+                <button type="button" class="info-btn small" aria-label="مشاهده جزئیات"></button>
+              </li>
+            </ul>
+          </div>
+
+          <a class="best-footer" href="#">مشاهده برترین ها</a>
         </div>
-
-        <ul class="best-list compact">
-          <li class="best-item">
-            <div class="best-rank">۲</div>
-            <div class="best-info">
-              <div class="best-name">امیرحسین حسین‌زاده</div>
-              <div class="best-team muted">تراکتور</div>
-            </div>
-            <div class="best-score">۷.۹</div>
-            <img src="amirhossien_image_thebest.jpg" alt="امیرحسین حسین‌زاده">
-            <button type="button" class="info-btn small" aria-label="مشاهده جزئیات"></button>
-          </li>
-          <li class="best-item">
-            <div class="best-rank">۳</div>
-            <div class="best-info">
-              <div class="best-name">رنی بوبوی</div>
-              <div class="best-team muted">چادرملو اردکان</div>
-            </div>
-            <div class="best-score">۷.۸</div>
-            <img src="reni_image_thebest.jpg" alt="رنی بویوی">
-            <button type="button" class="info-btn small" aria-label="مشاهده جزئیات"></button>
-          </li>
-        </ul>
-
-        <a class="best-footer" href="#">مشاهده برترین ها</a>
-      </div>
 
 
     <script>
@@ -674,33 +684,137 @@
       }
     });
 
-    // Localized live time/date updater.
-      (function () {
-        var timeEl = document.querySelector('[data-time]');
-        var dateEl = document.querySelector('[data-date]');
-        if (!timeEl || !dateEl) return;
+      // Localized live time/date updater.
+        (function () {
+          var timeEl = document.querySelector('[data-time]');
+          var dateEl = document.querySelector('[data-date]');
+          if (!timeEl || !dateEl) return;
 
-        function updateClock() {
-          var now = new Date();
-          var timeText = new Intl.DateTimeFormat('fa-IR', {
-            hour: '2-digit',
-            minute: '2-digit'
-          }).format(now);
+          function updateClock() {
+            var now = new Date();
+            var timeText = new Intl.DateTimeFormat('fa-IR', {
+              hour: '2-digit',
+              minute: '2-digit'
+            }).format(now);
 
-          var dateText = new Intl.DateTimeFormat('fa-IR', {
-            weekday: 'long',
-            day: 'numeric',
-            month: 'short'
-          }).format(now);
+            var dateText = new Intl.DateTimeFormat('fa-IR', {
+              weekday: 'long',
+              day: 'numeric',
+              month: 'short'
+            }).format(now);
 
-          timeEl.textContent = timeText;
-          dateEl.textContent = dateText;
-        }
+            timeEl.textContent = timeText;
+            dateEl.textContent = dateText;
+          }
 
-        updateClock();
-        setInterval(updateClock, 1000);
-      })();
-    </script>
-  </body>
+          updateClock();
+          setInterval(updateClock, 1000);
+        })();
+
+        // Best of the Month logic
+        (function() {
+          const data = {
+            'بازیکن': {
+              'آبان': { hero: { name: 'یاسر آسانی', team: 'استقلال', score: '۸.۴', img: 'jasir_asani_image_thebest.jpg' }, others: [{ name: 'امیرحسین حسین‌زاده', team: 'تراکتور', score: '۷.۹', img: 'amirhossien_image_thebest.jpg' }, { name: 'رنی بوبوی', team: 'چادرملو اردکان', score: '۷.۸', img: 'reni_image_thebest.jpg' }] },
+              'آذر': { hero: { name: 'مهدی ترابی', team: 'تراکتور', score: '۸.۶', img: 'amirhossien_image_thebest.jpg' }, others: [{ name: 'رامین رضاییان', team: 'استقلال', score: '۸.۱', img: 'jasir_asani_image_thebest.jpg' }, { name: 'امید عالیشاه', team: 'پرسپولیس', score: '۷.۹', img: 'reni_image_thebest.jpg' }] },
+              'مهر': { hero: { name: 'ماشاریپوف', team: 'استقلال', score: '۸.۲', img: 'jasir_asani_image_thebest.jpg' }, others: [{ name: 'ایوب العملود', team: 'پرسپولیس', score: '۸.۰', img: 'reni_image_thebest.jpg' }, { name: 'ریکاردو آلوز', team: 'تراکتور', score: '۷.۹', img: 'amirhossien_image_thebest.jpg' }] },
+              'شهریور': { hero: { name: 'شهریار مغانلو', team: 'سپاهان', score: '۸.۵', img: 'reni_image_thebest.jpg' }, others: [{ name: 'گئورگی گولسیانی', team: 'پرسپولیس', score: '۸.۲', img: 'amirhossien_image_thebest.jpg' }, { name: 'آرش رضاوند', team: 'استقلال', score: '۷.۸', img: 'jasir_asani_image_thebest.jpg' }] }
+            },
+            'مربی': {
+              'آبان': { hero: { name: 'خوان کارلوس گاریدو', team: 'پرسپولیس', score: '۸.۹', img: 'khabar1.jpg' }, others: [{ name: 'دراگان اسکوچیچ', team: 'تراکتور', score: '۸.۵', img: 'khabar2.webp' }, { name: 'پیتسو موسیمانه', team: 'استقلال', score: '۷.۶', img: 'khabar3.webp' }] },
+              'آذر': { hero: { name: 'سعید دقیقی', team: 'خیبر خرم‌آباد', score: '۸.۷', img: 'khabar4.webp' }, others: [{ name: 'ژوزه مورایس', team: 'سپاهان', score: '۸.۳', img: 'khabar5.webp' }, { name: 'مازیار زارع', team: 'ملوان', score: '۸.۱', img: 'khabar6.png' }] },
+              'مهر': { hero: { name: 'دراگان اسکوچیچ', team: 'تراکتور', score: '۹.۰', img: 'khabar7.webp' }, others: [{ name: 'یحیی گل‌محمدی', team: 'فولاد', score: '۸.۴', img: 'khabar8.webp' }, { name: 'مجتبی حسینی', team: 'آلومینیوم', score: '۸.۰', img: 'khabar1.jpg' }] },
+              'شهریور': { hero: { name: 'محرم نویدکیا', team: 'مس رفسنجان', score: '۸.۸', img: 'khabar2.webp' }, others: [{ name: 'مهدی تارتار', team: 'گل‌گهر', score: '۸.۲', img: 'khabar3.webp' }, { name: 'رضا مهاجری', team: 'خیبر', score: '۷.۹', img: 'khabar4.webp' }] }
+            },
+            'جوان': {
+              'آبان': { hero: { name: 'سعید سحرخیزان', team: 'اورنبورگ', score: '۸.۱', img: 'khabar5.webp' }, others: [{ name: 'محمدجواد حسین‌نژاد', team: 'آنژی', score: '۷.۸', img: 'khabar6.png' }, { name: 'کسری طاهری', team: 'روبین کازان', score: '۷.۵', img: 'khabar7.webp' }] },
+              'آذر': { hero: { name: 'امیررضا رفیعی', team: 'پرسپولیس', score: '۸.۳', img: 'khabar8.webp' }, others: [{ name: 'ابوالفضل زمانی', team: 'استقلال', score: '۸.۰', img: 'khabar1.jpg' }, { name: 'امیرمحمد رزاق‌نیا', team: 'گل‌گهر', score: '۷.۷', img: 'khabar2.webp' }] },
+              'مهر': { hero: { name: 'محمد عسگری', team: 'فولاد', score: '۸.۰', img: 'khabar3.webp' }, others: [{ name: 'آرشا شکوری', team: 'هوادار', score: '۷.۸', img: 'khabar4.webp' }, { name: 'نیما اندرز', team: 'لگانس', score: '۷.۶', img: 'khabar5.webp' }] },
+              'شهریور': { hero: { name: 'علی‌اصغر اعرابی', team: 'سپاهان', score: '۸.۲', img: 'khabar6.png' }, others: [{ name: 'منتظر محمد', team: 'نساجی', score: '۷.۹', img: 'khabar7.webp' }, { name: 'محمد قربانی', team: 'اورنبورگ', score: '۷.۷', img: 'khabar8.webp' }] }
+            },
+            'مهار': {
+              'آبان': { hero: { name: 'علیرضا بیرانوند', team: 'تراکتور', score: '۹.۱', img: 'khabar1.jpg' }, others: [{ name: 'سیدحسین حسینی', team: 'استقلال', score: '۸.۸', img: 'khabar2.webp' }, { name: 'الکسیس گندوز', team: 'پرسپولیس', score: '۸.۷', img: 'khabar3.webp' }] },
+              'آذر': { hero: { name: 'پیام نیازمند', team: 'سپاهان', score: '۸.۹', img: 'khabar4.webp' }, others: [{ name: 'کریستوفر کنت', team: 'فولاد', score: '۸.۶', img: 'khabar5.webp' }, { name: 'محمدرضا اخباری', team: 'گل‌گهر', score: '۸.۵', img: 'khabar6.png' }] },
+              'مهر': { hero: { name: 'حبیب فرعباسی', team: 'ملوان', score: '۸.۷', img: 'khabar7.webp' }, others: [{ name: 'حسین پورحمیدی', team: 'تراکتور', score: '۸.۴', img: 'khabar8.webp' }, { name: 'احمد گوهری', team: 'استقلال خوزستان', score: '۸.۳', img: 'khabar1.jpg' }] },
+              'شهریور': { hero: { name: 'محمدرضا خالدآبادی', team: 'استقلال', score: '۸.۵', img: 'khabar2.webp' }, others: [{ name: 'پارسا جعفری', team: 'ذوب‌آهن', score: '۸.۳', img: 'khabar3.webp' }, { name: 'علیرضا جعفرپور', team: 'شمس آذر', score: '۸.۱', img: 'khabar4.webp' }] }
+            },
+            'گل': {
+              'آبان': { hero: { name: 'اوستون اورونوف', team: 'پرسپولیس', score: '۹.۵', img: 'khabar5.webp' }, others: [{ name: 'جلال‌الدین ماشاریپوف', team: 'استقلال', score: '۹.۲', img: 'khabar6.png' }, { name: 'رحمان جعفری', team: 'تراکتور', score: '۹.۰', img: 'khabar7.webp' }] },
+              'آذر': { hero: { name: 'محمد محبی', team: 'روستوف', score: '۹.۴', img: 'khabar8.webp' }, others: [{ name: 'سردار آزمون', team: 'شباب الاهلی', score: '۹.۱', img: 'khabar1.jpg' }, { name: 'مهدی قایدی', team: 'اتحاد کلبا', score: '۸.۹', img: 'khabar2.webp' }] },
+              'مهر': { hero: { name: 'سعید مهری', team: 'پرسپولیس', score: '۹.۱', img: 'khabar3.webp' }, others: [{ name: 'محمد کریمی', team: 'سپاهان', score: '۸.۹', img: 'khabar4.webp' }, { name: 'رضا اسدی', team: 'سپاهان', score: '۸.۸', img: 'khabar5.webp' }] },
+              'شهریور': { hero: { name: 'امیرحسین حسین‌زاده', team: 'تراکتور', score: '۹.۳', img: 'khabar6.png' }, others: [{ name: 'رضا غندی‌پور', team: 'ملوان', score: '۹.۰', img: 'khabar7.webp' }, { name: 'مجتبی حقدوست', team: 'پیکان', score: '۸.۷', img: 'khabar8.webp' }] }
+            }
+          };
+
+          let currentType = 'بازیکن';
+          let currentMonth = 'آبان';
+
+          function updateUI() {
+            const monthLabel = document.getElementById('best-month-label');
+            monthLabel.textContent = `بهترین ${currentType} ماه ${currentMonth}`;
+
+            const content = data[currentType][currentMonth];
+            if (!content) return;
+
+            // Update Hero
+            document.getElementById('best-hero-type').textContent = `${currentType} برتر`;
+            document.getElementById('best-hero-name').textContent = content.hero.name;
+            document.getElementById('best-hero-team').textContent = content.hero.team;
+            document.getElementById('best-hero-score').textContent = content.hero.score;
+            document.getElementById('best-hero-img').src = content.hero.img;
+            document.getElementById('best-hero-img').alt = content.hero.name;
+
+            // Update List
+            const listItems = document.getElementById('best-list-items');
+            listItems.innerHTML = '';
+            content.others.forEach((item, index) => {
+              const li = document.createElement('li');
+              li.className = 'best-item';
+              li.innerHTML = `
+                <div class="best-rank">${index + 2}</div>
+                <div class="best-info">
+                  <div class="best-name">${item.name}</div>
+                  <div class="best-team muted">${item.team}</div>
+                </div>
+                <div class="best-score">${item.score}</div>
+                <img src="${item.img}" alt="${item.name}">
+                <button type="button" class="info-btn small" aria-label="مشاهده جزئیات"></button>
+              `;
+              listItems.appendChild(li);
+            });
+          }
+
+          // Tab switching
+          document.querySelectorAll('.best-tabs .tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+              document.querySelector('.best-tabs .tab.active').classList.remove('active');
+              tab.classList.add('active');
+              currentType = tab.getAttribute('data-type');
+              updateUI();
+            });
+          });
+
+          // Month switching
+          document.querySelectorAll('.month-option').forEach(option => {
+            option.addEventListener('click', (e) => {
+              e.preventDefault();
+              document.querySelector('.month-option.active-link').classList.remove('active-link');
+              option.classList.add('active-link');
+              currentMonth = option.getAttribute('data-month');
+              
+              // Close dropdown
+              const dropdown = option.closest('.dropdown');
+              dropdown.classList.remove('open');
+              dropdown.querySelector('.trigger').setAttribute('aria-expanded', 'false');
+
+              updateUI();
+            });
+          });
+
+          // Initial UI update
+          updateUI();
+        })();
+      </script>
+    </body>
 </html>
 
