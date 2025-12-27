@@ -847,6 +847,17 @@ body {
   justify-content: space-between;
   gap: 10px;
   margin-bottom: 15px; /* More space */
+  position: relative;
+  z-index: 10;
+}
+
+.best-tabs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 5;
 }
 
 .best-head h3 {
@@ -891,6 +902,7 @@ body {
 
 .best-hero {
   position: relative;
+  z-index: 1;
   overflow: hidden;
   border-radius: 14px;
   background: linear-gradient(135deg, #5e3db8, #3e1f96);
