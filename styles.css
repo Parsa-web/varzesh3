@@ -671,11 +671,15 @@ body {
 .polls-best {
   margin-top: 28px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: 1fr 1fr;
   gap: 18px;
   position: relative;
   z-index: 1; /* Ensure proper stacking context */
   overflow: visible; /* Allow dropdowns to extend beyond container */
+}
+
+.polls-best > .poll-card {
+  grid-row: 1 / -1;
 }
 
 .poll-card,
