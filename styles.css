@@ -837,20 +837,24 @@ body {
 }
 
 .best-tabs {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
   margin-bottom: 10px;
 }
 
 .best-tabs .tab {
+  flex: 1 1 auto;
+  min-width: calc(25% - 6px);
   border: none;
   background: #eef3ff;
   color: #1f4e9f;
-  padding: 8px 0;
+  padding: 8px 4px;
   border-radius: 10px;
   font-weight: 800;
+  font-size: 13px;
   cursor: pointer;
+  transition: all 0.2s ease;
 }
 
 .best-tabs .tab.active {

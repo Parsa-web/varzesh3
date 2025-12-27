@@ -601,13 +601,15 @@
             </div>
           </div>
 
-          <div class="best-tabs">
-            <button class="tab active" data-type="بازیکن">بازیکن</button>
-            <button class="tab" data-type="مربی">مربی</button>
-            <button class="tab" data-type="جوان">جوان</button>
-            <button class="tab" data-type="مهار">مهار</button>
-            <button class="tab" data-type="گل">گل</button>
-          </div>
+            <div class="best-tabs">
+              <button class="tab active" data-type="بازیکن">بازیکن</button>
+              <button class="tab" data-type="مربی">مربی</button>
+              <button class="tab" data-type="جوان">جوان</button>
+              <button class="tab" data-type="تیم">تیم</button>
+              <button class="tab" data-type="داور">داور</button>
+              <button class="tab" data-type="مهار">مهار</button>
+              <button class="tab" data-type="گل">گل</button>
+            </div>
 
           <div id="best-content-area">
             <div class="best-hero">
@@ -738,12 +740,24 @@
               'مهر': { hero: { name: 'حبیب فرعباسی', team: 'ملوان', score: '۸.۷', img: 'khabar7.webp' }, others: [{ name: 'حسین پورحمیدی', team: 'تراکتور', score: '۸.۴', img: 'khabar8.webp' }, { name: 'احمد گوهری', team: 'استقلال خوزستان', score: '۸.۳', img: 'khabar1.jpg' }] },
               'شهریور': { hero: { name: 'محمدرضا خالدآبادی', team: 'استقلال', score: '۸.۵', img: 'khabar2.webp' }, others: [{ name: 'پارسا جعفری', team: 'ذوب‌آهن', score: '۸.۳', img: 'khabar3.webp' }, { name: 'علیرضا جعفرپور', team: 'شمس آذر', score: '۸.۱', img: 'khabar4.webp' }] }
             },
-            'گل': {
-              'آبان': { hero: { name: 'اوستون اورونوف', team: 'پرسپولیس', score: '۹.۵', img: 'khabar5.webp' }, others: [{ name: 'جلال‌الدین ماشاریپوف', team: 'استقلال', score: '۹.۲', img: 'khabar6.png' }, { name: 'رحمان جعفری', team: 'تراکتور', score: '۹.۰', img: 'khabar7.webp' }] },
-              'آذر': { hero: { name: 'محمد محبی', team: 'روستوف', score: '۹.۴', img: 'khabar8.webp' }, others: [{ name: 'سردار آزمون', team: 'شباب الاهلی', score: '۹.۱', img: 'khabar1.jpg' }, { name: 'مهدی قایدی', team: 'اتحاد کلبا', score: '۸.۹', img: 'khabar2.webp' }] },
-              'مهر': { hero: { name: 'سعید مهری', team: 'پرسپولیس', score: '۹.۱', img: 'khabar3.webp' }, others: [{ name: 'محمد کریمی', team: 'سپاهان', score: '۸.۹', img: 'khabar4.webp' }, { name: 'رضا اسدی', team: 'سپاهان', score: '۸.۸', img: 'khabar5.webp' }] },
-              'شهریور': { hero: { name: 'امیرحسین حسین‌زاده', team: 'تراکتور', score: '۹.۳', img: 'khabar6.png' }, others: [{ name: 'رضا غندی‌پور', team: 'ملوان', score: '۹.۰', img: 'khabar7.webp' }, { name: 'مجتبی حقدوست', team: 'پیکان', score: '۸.۷', img: 'khabar8.webp' }] }
-            }
+              'گل': {
+                'آبان': { hero: { name: 'اوستون اورونوف', team: 'پرسپولیس', score: '۹.۵', img: 'khabar5.webp' }, others: [{ name: 'جلال‌الدین ماشاریپوف', team: 'استقلال', score: '۹.۲', img: 'khabar6.png' }, { name: 'رحمان جعفری', team: 'تراکتور', score: '۹.۰', img: 'khabar7.webp' }] },
+                'آذر': { hero: { name: 'محمد محبی', team: 'روستوف', score: '۹.۴', img: 'khabar8.webp' }, others: [{ name: 'سردار آزمون', team: 'شباب الاهلی', score: '۹.۱', img: 'khabar1.jpg' }, { name: 'مهدی قایدی', team: 'اتحاد کلبا', score: '۸.۹', img: 'khabar2.webp' }] },
+                'مهر': { hero: { name: 'سعید مهری', team: 'پرسپولیس', score: '۹.۱', img: 'khabar3.webp' }, others: [{ name: 'محمد کریمی', team: 'سپاهان', score: '۸.۹', img: 'khabar4.webp' }, { name: 'رضا اسدی', team: 'سپاهان', score: '۸.۸', img: 'khabar5.webp' }] },
+                'شهریور': { hero: { name: 'امیرحسین حسین‌زاده', team: 'تراکتور', score: '۹.۳', img: 'khabar6.png' }, others: [{ name: 'رضا غندی‌پور', team: 'ملوان', score: '۹.۰', img: 'khabar7.webp' }, { name: 'مجتبی حقدوست', team: 'پیکان', score: '۸.۷', img: 'khabar8.webp' }] }
+              },
+              'تیم': {
+                'آبان': { hero: { name: 'پرسپولیس', team: 'لیگ برتر', score: '۹.۰', img: 'khabar1.jpg' }, others: [{ name: 'چادرملو اردکان', team: 'لیگ برتر', score: '۸.۸', img: 'khabar2.webp' }, { name: 'ملوان بندر انزلی', team: 'لیگ برتر', score: '۸.۵', img: 'khabar3.webp' }] },
+                'آذر': { hero: { name: 'تراکتور', team: 'لیگ برتر', score: '۹.۲', img: 'khabar4.webp' }, others: [{ name: 'سپاهان', team: 'لیگ برتر', score: '۸.۹', img: 'khabar5.webp' }, { name: 'خیبر خرم‌آباد', team: 'لیگ برتر', score: '۸.۷', img: 'khabar6.png' }] },
+                'مهر': { hero: { name: 'ملوان', team: 'لیگ برتر', score: '۸.۹', img: 'khabar7.webp' }, others: [{ name: 'فولاد خوزستان', team: 'لیگ برتر', score: '۸.۶', img: 'khabar8.webp' }, { name: 'ذوب آهن', team: 'لیگ برتر', score: '۸.۴', img: 'khabar1.jpg' }] },
+                'شهریور': { hero: { name: 'سپاهان', team: 'لیگ برتر', score: '۹.۴', img: 'khabar2.webp' }, others: [{ name: 'استقلال', team: 'لیگ برتر', score: '۸.۷', img: 'khabar3.webp' }, { name: 'تراکتور', team: 'لیگ برتر', score: '۸.۵', img: 'khabar4.webp' }] }
+              },
+              'داور': {
+                'آبان': { hero: { name: 'بیژن حیدری', team: 'داور ملی', score: '۸.۵', img: 'khabar5.webp' }, others: [{ name: 'پیام حیدری', team: 'داور ملی', score: '۸.۳', img: 'khabar6.png' }, { name: 'امیر عرب‌براقی', team: 'داور ملی', score: '۸.۱', img: 'khabar7.webp' }] },
+                'آذر': { hero: { name: 'موعود بنیادی‌فر', team: 'داور بین‌المللی', score: '۸.۸', img: 'khabar8.webp' }, others: [{ name: 'وحید کاظمی', team: 'داور ملی', score: '۸.۴', img: 'khabar1.jpg' }, { name: 'مرتضی منصوریان', team: 'داور ملی', score: '۸.۲', img: 'khabar2.webp' }] },
+                'مهر': { hero: { name: 'پیام حیدری', team: 'داور ملی', score: '۸.۶', img: 'khabar3.webp' }, others: [{ name: 'کوپال ناظمی', team: 'داور ملی', score: '۸.۳', img: 'khabar4.webp' }, { name: 'حسن اکرمی', team: 'داور ملی', score: '۸.۱', img: 'khabar5.webp' }] },
+                'شهریور': { hero: { name: 'امیر عرب‌براقی', team: 'داور ملی', score: '۸.۷', img: 'khabar6.png' }, others: [{ name: 'بیژن حیدری', team: 'داور ملی', score: '۸.۵', img: 'khabar7.webp' }, { name: 'موعود بنیادی‌فر', team: 'داور بین‌المللی', score: '۸.۴', img: 'khabar8.webp' }] }
+              }
           };
 
           let currentType = 'بازیکن';
