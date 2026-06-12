@@ -1,0 +1,155 @@
+:root {
+  --bg: #0f7c87;
+  --bg-dark: #0b5f67;
+  --text: #0f1b2c;
+  --muted: #5a6b7c;
+  --line: #e4e8ed;
+  --card-bg: #ffffff;
+  --radius: 12px;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Vazirmatn", "IRANSans", system-ui, -apple-system, sans-serif;
+  background: #f5f7fa;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* ─── Header ─── */
+header {
+  background: var(--bg);
+  color: #fff;
+  padding: 18px 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+header p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* ─── Container ─── */
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+/* ─── Loading ─── */
+#loading {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--muted);
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--line);
+  border-top: 3px solid var(--bg);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 12px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ─── Error ─── */
+#error {
+  display: none;
+  text-align: center;
+  padding: 40px 20px;
+  color: #b91c1c;
+  background: #fef2f2;
+  border-radius: var(--radius);
+  margin: 20px 0;
+  font-weight: 600;
+}
+
+/* ─── News Grid ─── */
+#news-container {
+  display: grid;
+  gap: 16px;
+}
+
+.news-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid var(--line);
+}
+
+.news-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.news-card__img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: #e2e8f0;
+  display: block;
+}
+
+.news-card__title {
+  margin: 0;
+  padding: 16px 18px 18px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+/* ─── Footer ─── */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 480px) {
+  .news-card__img {
+    height: 160px;
+  }
+
+  .news-card__title {
+    font-size: 15px;
+    padding: 12px 14px 14px;
+  }
+
+  header h1 {
+    font-size: 18px;
+  }
+}
